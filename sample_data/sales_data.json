@@ -1,0 +1,7 @@
+[
+  { "date": "2026-12-01", "product": "Coffee Beans", "region": "KL", "units": 10, "unit_price": 45.00 },
+  { "date": "2026-12-01", "product": "Espresso Cup", "region": "Penang", "units": 5, "unit_price": 28.50 },
+  { "date": "2026-12-02", "product": "Coffee Beans", "region": "JB", "units": 8, "unit_price": 45.00 },
+  { "date": "2026-12-02", "product": "Grinder", "region": "KL", "units": 2, "unit_price": 320.00 },
+  { "date": "2026-12-03", "product": "Coffee Beans", "region": "KL", "units": 12, "unit_price": 45.00 }
+]
